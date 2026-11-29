@@ -46,7 +46,7 @@
 ```text
 Programming    22 hrs    ooooooooooooxxxxxxxx    54.01%
 Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.13%
-Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.46%
+Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.45%
 Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 ```
 <!-- END_SECTION:weektime -->
