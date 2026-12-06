@@ -44,10 +44,10 @@
 ### ⏰  This week I spent my free time on
 <!-- BGN_SECTION:weektime -->
 ```text
-Programming    22 hrs    ooooooooooooxxxxxxxx    54.00%
-Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.13%
+Programming    22 hrs    ooooooooooooxxxxxxxx    53.98%
+Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.16%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.45%
-Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.42%
+Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.41%
 ```
 <!-- END_SECTION:weektime -->
 
@@ -57,14 +57,14 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.42%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-05 07:20:42 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
-| [trojan-docker](https://github.com/EXP-Tools/trojan-docker) | 公开 | docker 一键部署 trojan 服务端 ：自建 VPS 科学上网 | 64 | 2026-12-05 06:56:55  |
+| [site-package](https://github.com/EXP-Tools/site-package) | 公开 | 站点功能组件 | 97 | 2026-12-06 07:57:10 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [trojan-docker](https://github.com/EXP-Tools/trojan-docker) | 公开 | [海伦代理] docker 一键部署 trojan 服务端 ：自建 VPS 科学上网 | 104 | 2026-12-06 05:53:57  |
+| [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 55 | 2026-12-05 18:02:07  |
+| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-05 09:36:06  |
 | [github-pages-music-player](https://github.com/EXP-Tools/github-pages-music-player) | 公开 | Github Pages 在线音乐播放器 | 28 | 2026-12-05 04:20:22  |
 | [casual-ro-server-docker](https://github.com/Casual-Ragnarok/casual-ro-server-docker) | 非公开 | 仙境 RO 传说 - 随缘仙境服务端（docker） | 2204 | 2026-12-05 02:38:45  |
 | [ro-docs](https://github.com/Casual-Ragnarok/ro-docs) | 公开 | 仙境 RO 传说 - 历年资料收录 | 147 | 2026-12-02 06:32:29  |
 | [house-design-showcase](https://github.com/Visuals-AI/house-design-showcase) | 公开 | 全屋设计需求和模型展示 | 49 | 2026-11-24 02:41:37  |
-| [house-design](https://github.com/Visuals-AI/house-design) | 非公开 | AI 室内设计 | 238 | 2026-11-24 02:39:03  |
-| [rich4-online](https://github.com/EXP-Games/rich4-online) | 非公开 | 大富翁4 多人联机版（原版重制） | 49 | 2026-11-17 16:49:39  |
 <!-- END_SECTION:activity -->
 
 
