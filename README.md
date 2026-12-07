@@ -46,8 +46,8 @@
 ```text
 Programming    22 hrs    ooooooooooooxxxxxxxx    53.98%
 Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.16%
-Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.45%
-Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.41%
+Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.46%
+Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 ```
 <!-- END_SECTION:weektime -->
 
@@ -57,14 +57,14 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.41%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [site-package](https://github.com/EXP-Tools/site-package) | 公开 | 站点功能组件 | 97 | 2026-12-06 07:57:10 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
-| [trojan-docker](https://github.com/EXP-Tools/trojan-docker) | 公开 | [海伦代理] docker 一键部署 trojan 服务端 ：自建 VPS 科学上网 | 104 | 2026-12-06 05:53:57  |
+| [hexo-workspace-template](https://github.com/EXP-Docs/hexo-workspace-template) | 非公开 | None | 1 | 2026-12-07 07:53:16 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [OldGame-Roms](https://github.com/EXP-Games/OldGame-Roms) | 公开 | 童年老游戏 ROMs | 2 | 2026-12-06 18:12:27  |
+| [film-tv](https://github.com/EXP-Res/film-tv) | 公开 | 经典影视资源 | 1 | 2026-12-06 17:43:53  |
+| [py-transgpt](https://github.com/EXP-Codes/py-transgpt) | 公开 | python 长文本/多平台翻译器（目前支持 baidu、tencent、chatgpt） | 38 | 2026-12-06 15:27:28  |
+| [Pokemon-Roms](https://github.com/EXP-Games/Pokemon-Roms) | 公开 | 口袋妖怪 模拟器 ROM 合集 | 1 | 2026-12-06 15:00:00  |
+| [trojan-docker](https://github.com/EXP-Tools/trojan-docker) | 公开 | [海伦代理] docker 一键部署 trojan 服务端 ：自建 VPS 科学上网 | 106 | 2026-12-06 14:23:10  |
+| [site-package](https://github.com/EXP-Tools/site-package) | 公开 | 站点功能组件 | 101 | 2026-12-06 12:35:41  |
 | [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 55 | 2026-12-05 18:02:07  |
-| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-05 09:36:06  |
-| [github-pages-music-player](https://github.com/EXP-Tools/github-pages-music-player) | 公开 | Github Pages 在线音乐播放器 | 28 | 2026-12-05 04:20:22  |
-| [casual-ro-server-docker](https://github.com/Casual-Ragnarok/casual-ro-server-docker) | 非公开 | 仙境 RO 传说 - 随缘仙境服务端（docker） | 2204 | 2026-12-05 02:38:45  |
-| [ro-docs](https://github.com/Casual-Ragnarok/ro-docs) | 公开 | 仙境 RO 传说 - 历年资料收录 | 147 | 2026-12-02 06:32:29  |
-| [house-design-showcase](https://github.com/Visuals-AI/house-design-showcase) | 公开 | 全屋设计需求和模型展示 | 49 | 2026-11-24 02:41:37  |
 <!-- END_SECTION:activity -->
 
 
@@ -82,7 +82,7 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.41%
 | [articles](https://github.com/lyy289065406/articles) | [从零开始搭建 AI 环境](https://exp-blog.com/ai/ai-env/) | 2026-05-05 01:32:24  |
 | [articles](https://github.com/lyy289065406/articles) | [如何使用 AI 一键规划旅行行程](https://exp-blog.com/travel/ru-he-shi-yong-ai-yi-jian-gui-hua-lu-xing-xing-cheng/) | 2026-01-02 01:32:09  |
 | [articles](https://github.com/lyy289065406/articles) | [Switch RetroArch 万能模拟器安装使用笔记](https://exp-blog.com/game/switch/retroarch-sop/) | 2025-11-01 07:51:43  |
-| [re0-web](https://github.com/re-zero-khis/re0-web) | [『一起干吧』](https://re0zero.top/mdbook/book/markdown/ch/chapter100/40.html) | 2026-11-08 17:21:17 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [re0-web](https://github.com/re-zero-khis/re0-web) | [『雏』](https://re0zero.top/mdbook/book/markdown/ch/chapter100/50.html) | 2026-12-06 17:09:00 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
 <!-- END_SECTION:article -->
 
 
