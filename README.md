@@ -44,9 +44,9 @@
 ### ⏰  This week I spent my free time on
 <!-- BGN_SECTION:weektime -->
 ```text
-Programming    22 hrs    ooooooooooooxxxxxxxx    53.98%
-Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.16%
-Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.46%
+Programming    22 hrs    ooooooooooooxxxxxxxx    53.96%
+Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.17%
+Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
 Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 ```
 <!-- END_SECTION:weektime -->
@@ -57,7 +57,7 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [hexo-workspace-template](https://github.com/EXP-Docs/hexo-workspace-template) | 非公开 | None | 1 | 2026-12-07 07:53:16 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [hexo-workspace-template](https://github.com/EXP-Docs/hexo-workspace-template) | 非公开 | None | 29 | 2026-12-08 05:52:18 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
 | [OldGame-Roms](https://github.com/EXP-Games/OldGame-Roms) | 公开 | 童年老游戏 ROMs | 2 | 2026-12-06 18:12:27  |
 | [film-tv](https://github.com/EXP-Res/film-tv) | 公开 | 经典影视资源 | 1 | 2026-12-06 17:43:53  |
 | [py-transgpt](https://github.com/EXP-Codes/py-transgpt) | 公开 | python 长文本/多平台翻译器（目前支持 baidu、tencent、chatgpt） | 38 | 2026-12-06 15:27:28  |
@@ -73,8 +73,7 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 <!-- BGN_SECTION:article -->
 | repo | article | push time |
 |:------|:------|:------|
-| [articles](https://github.com/lyy289065406/articles) | [从零开始买首套房实践笔记](https://exp-blog.com/finance/buying-first-home-practical/) | 2026-08-16 08:52:29 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
-| [articles](https://github.com/lyy289065406/articles) | [论 Agent 的最佳实践：OpenCode vs Claude Code vs Codex](https://exp-blog.com/ai/agent-best-practice/) | 2026-06-07 13:16:35  |
+| [articles](https://github.com/lyy289065406/articles) | [论 Agent 的最佳实践：OpenCode vs Claude Code vs Codex](https://exp-blog.com/ai/agent-best-practice/) | 2026-06-07 13:16:35 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
 | [articles](https://github.com/lyy289065406/articles) | [Codex 安装配置笔记](https://exp-blog.com/ai/codex-setup/) | 2026-06-07 05:40:00  |
 | [articles](https://github.com/lyy289065406/articles) | [CodeX / ChatGPT 稳定通过手机认证指引](https://exp-blog.com/ai/codex-auth/) | 2026-06-03 17:06:00  |
 | [articles](https://github.com/lyy289065406/articles) | [Claude Code 安装配置笔记](https://exp-blog.com/ai/claude-code-setup/) | 2026-06-01 17:47:24  |
@@ -82,6 +81,7 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 | [articles](https://github.com/lyy289065406/articles) | [从零开始搭建 AI 环境](https://exp-blog.com/ai/ai-env/) | 2026-05-05 01:32:24  |
 | [articles](https://github.com/lyy289065406/articles) | [如何使用 AI 一键规划旅行行程](https://exp-blog.com/travel/ru-he-shi-yong-ai-yi-jian-gui-hua-lu-xing-xing-cheng/) | 2026-01-02 01:32:09  |
 | [articles](https://github.com/lyy289065406/articles) | [Switch RetroArch 万能模拟器安装使用笔记](https://exp-blog.com/game/switch/retroarch-sop/) | 2025-11-01 07:51:43  |
+| [articles](https://github.com/lyy289065406/articles) | [Switch 使用 DBI 安装免费游戏笔记](https://exp-blog.com/game/switch/dbi-install-games/) | 2025-10-25 15:38:35  |
 | [re0-web](https://github.com/re-zero-khis/re0-web) | [『雏』](https://re0zero.top/mdbook/book/markdown/ch/chapter100/50.html) | 2026-12-06 17:09:00 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
 <!-- END_SECTION:article -->
 
