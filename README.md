@@ -44,8 +44,8 @@
 ### ⏰  This week I spent my free time on
 <!-- BGN_SECTION:weektime -->
 ```text
-Programming    22 hrs    ooooooooooooxxxxxxxx    53.96%
-Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.17%
+Programming    22 hrs    ooooooooooooxxxxxxxx    53.95%
+Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.18%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
 Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 ```
@@ -57,14 +57,14 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [hexo-workspace-template](https://github.com/EXP-Docs/hexo-workspace-template) | 非公开 | None | 29 | 2026-12-08 05:52:18 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-09 01:27:45 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [hexo-workspace-template](https://github.com/EXP-Docs/hexo-workspace-template) | 非公开 | None | 29 | 2026-12-08 05:52:18  |
 | [OldGame-Roms](https://github.com/EXP-Games/OldGame-Roms) | 公开 | 童年老游戏 ROMs | 2 | 2026-12-06 18:12:27  |
 | [film-tv](https://github.com/EXP-Res/film-tv) | 公开 | 经典影视资源 | 1 | 2026-12-06 17:43:53  |
 | [py-transgpt](https://github.com/EXP-Codes/py-transgpt) | 公开 | python 长文本/多平台翻译器（目前支持 baidu、tencent、chatgpt） | 38 | 2026-12-06 15:27:28  |
 | [Pokemon-Roms](https://github.com/EXP-Games/Pokemon-Roms) | 公开 | 口袋妖怪 模拟器 ROM 合集 | 1 | 2026-12-06 15:00:00  |
 | [trojan-docker](https://github.com/EXP-Tools/trojan-docker) | 公开 | [海伦代理] docker 一键部署 trojan 服务端 ：自建 VPS 科学上网 | 106 | 2026-12-06 14:23:10  |
 | [site-package](https://github.com/EXP-Tools/site-package) | 公开 | 站点功能组件 | 101 | 2026-12-06 12:35:41  |
-| [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 55 | 2026-12-05 18:02:07  |
 <!-- END_SECTION:activity -->
 
 
