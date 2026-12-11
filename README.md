@@ -47,7 +47,7 @@
 Programming    22 hrs    ooooooooooooxxxxxxxx    53.95%
 Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.18%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
-Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
+Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
 ```
 <!-- END_SECTION:weektime -->
 
