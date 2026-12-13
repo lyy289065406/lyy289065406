@@ -44,10 +44,10 @@
 ### ⏰  This week I spent my free time on
 <!-- BGN_SECTION:weektime -->
 ```text
-Programming    22 hrs    ooooooooooooxxxxxxxx    53.95%
+Programming    22 hrs    ooooooooooooxxxxxxxx    53.94%
 Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.18%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
-Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
+Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 ```
 <!-- END_SECTION:weektime -->
 
@@ -57,14 +57,14 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-12 04:47:53 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1158 | 2026-12-13 07:09:58 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [casual-ro-server](https://github.com/Casual-Ragnarok/casual-ro-server) | 非公开 | 随缘仙境 - 服务端源码 | 15 | 2026-12-13 05:05:11  |
+| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-13 03:38:22  |
+| [grf-crypto-mgr](https://github.com/Casual-Ragnarok/grf-crypto-mgr) | 非公开 | GRF 加解密管理器 | 140 | 2026-12-12 15:51:10  |
 | [ro-store-hexo](https://github.com/Casual-Ragnarok/ro-store-hexo) | 非公开 | 仙境商城 | 653 | 2026-12-12 03:32:18  |
 | [hexo-workspace-template](https://github.com/EXP-Docs/hexo-workspace-template) | 非公开 | None | 29 | 2026-12-08 05:52:18  |
 | [OldGame-Roms](https://github.com/EXP-Games/OldGame-Roms) | 公开 | 童年老游戏 ROMs | 2 | 2026-12-06 18:12:27  |
 | [film-tv](https://github.com/EXP-Res/film-tv) | 公开 | 经典影视资源 | 1 | 2026-12-06 17:43:53  |
-| [py-transgpt](https://github.com/EXP-Codes/py-transgpt) | 公开 | python 长文本/多平台翻译器（目前支持 baidu、tencent、chatgpt） | 38 | 2026-12-06 15:27:28  |
-| [Pokemon-Roms](https://github.com/EXP-Games/Pokemon-Roms) | 公开 | 口袋妖怪 模拟器 ROM 合集 | 1 | 2026-12-06 15:00:00  |
-| [trojan-docker](https://github.com/EXP-Tools/trojan-docker) | 公开 | [海伦代理] docker 一键部署 trojan 服务端 ：自建 VPS 科学上网 | 106 | 2026-12-06 14:23:10  |
 <!-- END_SECTION:activity -->
 
 
