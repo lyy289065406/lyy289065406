@@ -45,7 +45,7 @@
 <!-- BGN_SECTION:weektime -->
 ```text
 Programming    22 hrs    ooooooooooooxxxxxxxx    53.94%
-Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.17%
+Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.18%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
 Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 ```
@@ -57,14 +57,14 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-22 01:17:28 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [ro-assistant](https://github.com/Casual-Ragnarok/ro-assistant) | 非公开 | RO 助手：内嵌客户端 UI，支持拍卖行、市场、KO榜、内挂 | 9 | 2026-12-23 02:55:17 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-23 02:39:54  |
+| [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 56 | 2026-12-22 17:01:53  |
 | [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1164 | 2026-12-21 16:38:57  |
 | [grf-crypto-mgr](https://github.com/Casual-Ragnarok/grf-crypto-mgr) | 非公开 | GRF 加解密管理器 | 141 | 2026-12-16 01:40:24  |
 | [casual-ro-feature-showcase](https://github.com/Casual-Ragnarok/casual-ro-feature-showcase) | 公开 | 随缘仙境特色展示 | 26 | 2026-12-15 05:47:33  |
 | [casual-ro-server](https://github.com/Casual-Ragnarok/casual-ro-server) | 非公开 | 随缘仙境 - 服务端源码 | 15 | 2026-12-14 15:54:56  |
 | [ro-store-hexo](https://github.com/Casual-Ragnarok/ro-store-hexo) | 非公开 | 仙境商城 | 653 | 2026-12-12 03:32:18  |
-| [hexo-workspace-template](https://github.com/EXP-Docs/hexo-workspace-template) | 非公开 | None | 29 | 2026-12-08 05:52:18  |
-| [OldGame-Roms](https://github.com/EXP-Games/OldGame-Roms) | 公开 | 童年老游戏 ROMs | 2 | 2026-12-06 18:12:27  |
 <!-- END_SECTION:activity -->
 
 
