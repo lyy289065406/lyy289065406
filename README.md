@@ -44,10 +44,10 @@
 ### ⏰  This week I spent my free time on
 <!-- BGN_SECTION:weektime -->
 ```text
-Programming    22 hrs    ooooooooooooxxxxxxxx    53.93%
-Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.19%
+Programming    22 hrs    ooooooooooooxxxxxxxx    53.92%
+Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.20%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
-Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
+Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
 ```
 <!-- END_SECTION:weektime -->
 
@@ -57,8 +57,8 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.40%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [call-by-sms](https://github.com/EXP-Tools/call-by-sms) | 非公开 | None | 15 | 2026-12-24 07:01:01 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
-| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-24 01:13:25  |
+| [call-by-sms](https://github.com/EXP-Tools/call-by-sms) | 非公开 | None | 32 | 2026-12-25 07:16:10 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-25 01:33:05  |
 | [ro-assistant](https://github.com/Casual-Ragnarok/ro-assistant) | 非公开 | RO 助手：内嵌客户端 UI，支持拍卖行、市场、KO榜、内挂 | 13 | 2026-12-23 21:24:36  |
 | [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 56 | 2026-12-22 17:01:53  |
 | [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1164 | 2026-12-21 16:38:57  |
