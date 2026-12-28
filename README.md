@@ -44,8 +44,8 @@
 ### ⏰  This week I spent my free time on
 <!-- BGN_SECTION:weektime -->
 ```text
-Programming    22 hrs    ooooooooooooxxxxxxxx    53.93%
-Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.20%
+Programming    22 hrs    ooooooooooooxxxxxxxx    53.92%
+Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.21%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
 Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
 ```
@@ -57,14 +57,14 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [gpt-reset-radar](https://github.com/Visuals-AI/gpt-reset-radar) | 公开 | GPT 额度重置情报（支持发邮箱） | 16 | 2026-12-27 03:57:25 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
-| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-27 03:31:53  |
+| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-27 18:21:56 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [casual-ro-wiki](https://github.com/Casual-Ragnarok/casual-ro-wiki) | 公开 | 随缘仙境 bot wiki （支持 MCP） | 22 | 2026-12-27 18:21:34  |
+| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1166 | 2026-12-27 14:34:04  |
+| [gpt-reset-radar](https://github.com/Visuals-AI/gpt-reset-radar) | 公开 | GPT 额度重置情报（支持发邮箱） | 16 | 2026-12-27 03:57:25  |
 | [site-package](https://github.com/EXP-Tools/site-package) | 公开 | 站点功能组件 | 102 | 2026-12-26 09:46:58  |
-| [casual-ro-wiki](https://github.com/Casual-Ragnarok/casual-ro-wiki) | 非公开 | 随缘仙境 bot wiki , 支持 MCP | 6 | 2026-12-26 05:55:37  |
 | [call-by-sms](https://github.com/EXP-Tools/call-by-sms) | 非公开 | None | 36 | 2026-12-25 11:36:29  |
 | [ro-assistant](https://github.com/Casual-Ragnarok/ro-assistant) | 非公开 | RO 助手：内嵌客户端 UI，支持拍卖行、市场、KO榜、内挂 | 13 | 2026-12-23 21:24:36  |
 | [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 56 | 2026-12-22 17:01:53  |
-| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1164 | 2026-12-21 16:38:57  |
 <!-- END_SECTION:activity -->
 
 
