@@ -44,7 +44,7 @@
 ### ⏰  This week I spent my free time on
 <!-- BGN_SECTION:weektime -->
 ```text
-Programming    22 hrs    ooooooooooooxxxxxxxx    53.92%
+Programming    22 hrs    ooooooooooooxxxxxxxx    53.91%
 Learning       09 hrs    ooooooxxxxxxxxxxxxxx    21.22%
 Writing        02 hrs    ooxxxxxxxxxxxxxxxxxx    03.48%
 Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
@@ -57,14 +57,14 @@ Playing        09 hrs    ooooooxxxxxxxxxxxxxx    21.39%
 <!-- BGN_SECTION:activity -->
 | repo | visibility | description | commit count | push time |
 |:------|:------|:------|:------|:------|
-| [casual-ro-wiki](https://github.com/Casual-Ragnarok/casual-ro-wiki) | 公开 | 随缘仙境 bot wiki （支持 MCP） | 30 | 2026-12-30 02:55:53 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
-| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-30 01:43:48  |
+| [ro-repo-relation](https://github.com/Casual-Ragnarok/ro-repo-relation) | 公开 | RO 仓库关系梳理 | 17 | 2026-12-31 01:24:07 ![news](https://github.com/lyy289065406/lyy289065406/blob/master/imgs/new.gif) |
+| [casualro-server](https://github.com/Casual-Ragnarok/casualro-server) | 非公开 | 随缘仙境服务端 | 1 | 2026-12-30 17:40:10  |
+| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1168 | 2026-12-30 16:42:19  |
+| [casual-ro-wiki](https://github.com/Casual-Ragnarok/casual-ro-wiki) | 公开 | 随缘仙境 bot wiki （支持 MCP） | 33 | 2026-12-30 11:17:00  |
+| [casual-ro-website](https://github.com/Casual-Ragnarok/casual-ro-website) | 公开 | 仙境 RO 传说 - 随缘仙境主站 | 26 | 2026-12-30 11:01:34  |
+| [casual-ro-feature-showcase](https://github.com/Casual-Ragnarok/casual-ro-feature-showcase) | 公开 | 随缘仙境特色展示 | 28 | 2026-12-30 11:01:31  |
 | [gpt-reset-radar](https://github.com/Visuals-AI/gpt-reset-radar) | 公开 | GPT 额度重置情报（支持发邮箱） | 16 | 2026-12-29 04:41:56  |
-| [casual-ro-client-patch](https://github.com/Casual-Ragnarok/casual-ro-client-patch) | 非公开 | 仙境 RO 传说 - 随缘仙境客户端（补丁） | 1167 | 2026-12-28 17:08:22  |
 | [site-package](https://github.com/EXP-Tools/site-package) | 公开 | 站点功能组件 | 102 | 2026-12-26 09:46:58  |
-| [call-by-sms](https://github.com/EXP-Tools/call-by-sms) | 非公开 | None | 36 | 2026-12-25 11:36:29  |
-| [ro-assistant](https://github.com/Casual-Ragnarok/ro-assistant) | 非公开 | RO 助手：内嵌客户端 UI，支持拍卖行、市场、KO榜、内挂 | 13 | 2026-12-23 21:24:36  |
-| [ragexe-diff](https://github.com/Casual-Ragnarok/ragexe-diff) | 非公开 | RO 客户端 Ragexe diff 工具与存档（Nemo & Warp） | 56 | 2026-12-22 17:01:53  |
 <!-- END_SECTION:activity -->
 
 
